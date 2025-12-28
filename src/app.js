@@ -47,7 +47,8 @@ app.get('/health', (req, res) => {
 // API Routes
 // TODO: Add routes here
 app.use('/v1/mosques', require('./routes/mosques'));
-//app.use('/v1/adhan', require('./routes/adhan'));
+app.use('/v1/adhan', require('./routes/adhan'));
+pp.use('/v1/intangible', require('./routes/intangible'));
 
 // 404 handler
 app.use((req, res) => {
