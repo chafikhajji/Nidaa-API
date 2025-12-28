@@ -1,0 +1,125 @@
+[
+  {
+    "id": "adhan_001",
+    "mosque_id": "mosque_zitouna_001",
+    "imam_name": "Sheikh Ahmed Ben Mahmoud",
+    "imam_name_ar": "الشيخ أحمد بن محمود",
+    "recorded_date": "2023-11-15",
+    "prayer_time": "fajr",
+    "audio": {
+      "url": "https://example.com/audio/adhan_zitouna_fajr.mp3",
+      "duration_seconds": 245,
+      "format": "mp3",
+      "bitrate_kbps": 320,
+      "sample_rate_hz": 44100
+    },
+    "cultural_metadata": {
+      "tabaa": "saba",
+      "tempo": "moderate",
+      "emotional_tone": "contemplative",
+      "regional_style": "tunis_medina_traditional",
+      "ornamentation_level": "high",
+      "vocal_technique": ["nasal_resonance", "melismatic"],
+      "maqam_notes": "Uses traditional Saba maqam with characteristic flat third"
+    },
+    "transmission": {
+      "learned_from": "Sheikh Hassan Al-Tunisi",
+      "teaching_method": "oral_apprenticeship",
+      "years_of_study": 8,
+      "lineage_depth": 5
+    },
+    "preservation": {
+      "status": "documented",
+      "urgency": "medium",
+      "alternate_recordings": 2,
+      "last_documented": "2023-11-15"
+    },
+    "description": {
+      "en": "Traditional Fajr adhan in Saba maqam, representing the classical Tunisian Maliki style with extended melodic ornamentation.",
+      "fr": "Adhan traditionnel du Fajr en maqam Saba, représentant le style classique tunisien maliki avec ornementation mélodique étendue.",
+      "ar": "أذان الفجر التقليدي بمقام الصبا، يمثل الأسلوب المالكي التونسي الكلاسيكي مع الزخرفة اللحنية الممتدة"
+    }
+  },
+  {
+    "id": "adhan_002",
+    "mosque_id": "mosque_zitouna_001",
+    "imam_name": "Sheikh Ahmed Ben Mahmoud",
+    "imam_name_ar": "الشيخ أحمد بن محمود",
+    "recorded_date": "2023-11-15",
+    "prayer_time": "dhuhr",
+    "audio": {
+      "url": "https://example.com/audio/adhan_zitouna_dhuhr.mp3",
+      "duration_seconds": 198,
+      "format": "mp3",
+      "bitrate_kbps": 320,
+      "sample_rate_hz": 44100
+    },
+    "cultural_metadata": {
+      "tabaa": "rast",
+      "tempo": "moderate_to_fast",
+      "emotional_tone": "energetic",
+      "regional_style": "tunis_urban",
+      "ornamentation_level": "medium",
+      "vocal_technique": ["clear_projection", "rhythmic"],
+      "maqam_notes": "Rast maqam suitable for midday prayer, bright and uplifting"
+    },
+    "transmission": {
+      "learned_from": "Sheikh Hassan Al-Tunisi",
+      "teaching_method": "oral_with_notation",
+      "years_of_study": 8,
+      "lineage_depth": 5
+    },
+    "preservation": {
+      "status": "documented",
+      "urgency": "low",
+      "alternate_recordings": 4,
+      "last_documented": "2023-11-15"
+    },
+    "description": {
+      "en": "Dhuhr adhan in Rast maqam, characterized by a brighter, more energetic delivery appropriate for midday.",
+      "fr": "Adhan de Dhuhr en maqam Rast, caractérisé par une livraison plus lumineuse et énergique appropriée pour midi.",
+      "ar": "أذان الظهر بمقام الراست، يتميز بأداء أكثر إشراقاً وحيوية مناسب لوقت الظهيرة"
+    }
+  },
+  {
+    "id": "adhan_003",
+    "mosque_id": "mosque_kairouan_003",
+    "imam_name": "Sheikh Mohamed Al-Kairouani",
+    "imam_name_ar": "الشيخ محمد القيرواني",
+    "recorded_date": "2024-01-20",
+    "prayer_time": "fajr",
+    "audio": {
+      "url": "https://example.com/audio/adhan_kairouan_fajr.mp3",
+      "duration_seconds": 312,
+      "format": "mp3",
+      "bitrate_kbps": 320,
+      "sample_rate_hz": 44100
+    },
+    "cultural_metadata": {
+      "tabaa": "hijaz",
+      "tempo": "slow",
+      "emotional_tone": "devotional",
+      "regional_style": "kairouan_classical",
+      "ornamentation_level": "very_high",
+      "vocal_technique": ["extended_phrases", "dramatic_intervals"],
+      "maqam_notes": "Hijaz maqam with extended improvisation, very traditional Kairouan style"
+    },
+    "transmission": {
+      "learned_from": "Sheikh Ibrahim Al-Qayrawani",
+      "teaching_method": "oral_only",
+      "years_of_study": 12,
+      "lineage_depth": 7
+    },
+    "preservation": {
+      "status": "endangered",
+      "urgency": "high",
+      "alternate_recordings": 1,
+      "last_documented": "2024-01-20"
+    },
+    "description": {
+      "en": "Rare Kairouan-style Fajr adhan in Hijaz maqam, featuring extended melodic improvisation rarely heard today.",
+      "fr": "Adhan rare du style Kairouan pour Fajr en maqam Hijaz, avec improvisation mélodique étendue rarement entendue aujourd'hui.",
+      "ar": "أذان الفجر النادر بأسلوب القيروان بمقام الحجاز، يتميز بالارتجال اللحني الممتد نادراً ما يُسمع اليوم"
+    }
+  }
+]

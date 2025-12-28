@@ -1,0 +1,57 @@
+[
+  {
+    "id": "intang_001",
+    "name": "Maliki Adhan Tradition - Zitouna Style",
+    "name_ar": "تقليد الأذان المالكي - أسلوب الزيتونة",
+    "type": "sonic",
+    "status": "vulnerable",
+    "practitioner_count": 5,
+    "urgency_level": 3,
+    "last_documented": "2023-11-15",
+    "related_mosques": ["mosque_zitouna_001"],
+    "related_regions": ["tunis_medina"],
+    "description": {
+      "en": "Traditional Maliki adhan style transmitted through Zitouna Mosque imams, characterized by extensive use of Saba and Rast maqamat with high ornamentation.",
+      "fr": "Style traditionnel d'adhan maliki transmis par les imams de la mosquée Zitouna, caractérisé par l'utilisation extensive des maqamat Saba et Rast avec haute ornementation.",
+      "ar": "أسلوب الأذان المالكي التقليدي الذي توارثه أئمة جامع الزيتونة، يتميز باستخدام واسع لمقامات الصبا والراست مع زخرفة عالية"
+    },
+    "preservation_actions": [
+      "Audio recordings completed (3 recordings)",
+      "Transmission chain documented",
+      "Awaiting video documentation",
+      "Oral history interviews scheduled"
+    ],
+    "threats": [
+      "Aging practitioners (average age 65)",
+      "Preference for standardized recordings",
+      "Limited apprenticeship opportunities"
+    ]
+  },
+  {
+    "id": "intang_002",
+    "name": "Kairouan Classical Adhan",
+    "name_ar": "الأذان الكلاسيكي القيرواني",
+    "type": "sonic",
+    "status": "endangered",
+    "practitioner_count": 2,
+    "urgency_level": 5,
+    "last_documented": "2024-01-20",
+    "related_mosques": ["mosque_kairouan_003"],
+    "related_regions": ["kairouan"],
+    "description": {
+      "en": "The oldest continuous adhan tradition in Tunisia, featuring extended improvisation in Hijaz maqam. Only two living practitioners remain.",
+      "fr": "La plus ancienne tradition continue d'adhan en Tunisie, avec improvisation étendue en maqam Hijaz. Seulement deux praticiens vivants restent.",
+      "ar": "أقدم تقليد مستمر للأذان في تونس، يتميز بالارتجال الممتد في مقام الحجاز. لا يبقى سوى اثنين من الممارسين الأحياء"
+    },
+    "preservation_actions": [
+      "Emergency audio documentation completed",
+      "Oral history with practitioners recorded",
+      "Teaching materials being developed"
+    ],
+    "threats": [
+      "Only 2 practitioners remaining (ages 72 and 68)",
+      "No apprentices currently learning",
+      "Risk of complete loss within 10 years"
+    ]
+  }
+]

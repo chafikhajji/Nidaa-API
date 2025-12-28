@@ -1,0 +1,110 @@
+[
+  {
+    "id": "mosque_zitouna_001",
+    "name": "Grande Mosquée Zitouna",
+    "name_ar": "جامع الزيتونة",
+    "region": "tunis_medina",
+    "location": {
+      "lat": 36.8169,
+      "lng": 10.1708,
+      "address": "Rue Jemaa Zitouna, Tunis Medina"
+    },
+    "established_year": 732,
+    "architectural_style": "maghrebi",
+    "capacity": 5000,
+    "features": ["historic", "educational", "tourist_accessible"],
+    "adhan_style": "maliki_traditional",
+    "visiting_info": {
+      "dress_code": "modest_required",
+      "photography": "exterior_only",
+      "women_section": "separate_entrance",
+      "accessibility": "partial_wheelchair",
+      "donation_suggested_tnd": "5-10",
+      "guided_tours": true
+    },
+    "prayer_times": {
+      "fajr": "05:30",
+      "dhuhr": "12:45",
+      "asr": "15:30",
+      "maghrib": "18:00",
+      "isha": "19:30"
+    },
+    "description": {
+      "en": "The Great Mosque of Zitouna is one of the most important mosques in Tunisia, founded in 732 CE.",
+      "fr": "La Grande Mosquée de la Zitouna est l'une des mosquées les plus importantes de Tunisie, fondée en 732 après J.-C.",
+      "ar": "جامع الزيتونة من أهم المساجد في تونس، تأسس عام 732 ميلادي"
+    }
+  },
+  {
+    "id": "mosque_sidi_mahrez_002",
+    "name": "Mosquée Sidi Mahrez",
+    "name_ar": "جامع سيدي محرز",
+    "region": "tunis_medina",
+    "location": {
+      "lat": 36.8100,
+      "lng": 10.1650,
+      "address": "Place Sidi Mahrez, Tunis"
+    },
+    "established_year": 1692,
+    "architectural_style": "ottoman_maghrebi",
+    "capacity": 2000,
+    "features": ["historic", "community"],
+    "adhan_style": "ottoman_influenced",
+    "visiting_info": {
+      "dress_code": "modest_required",
+      "photography": "exterior_only",
+      "women_section": "separate_floor",
+      "accessibility": "stairs_only",
+      "donation_suggested_tnd": "3-5",
+      "guided_tours": false
+    },
+    "prayer_times": {
+      "fajr": "05:30",
+      "dhuhr": "12:45",
+      "asr": "15:30",
+      "maghrib": "18:00",
+      "isha": "19:30"
+    },
+    "description": {
+      "en": "Named after the patron saint of Tunis, this mosque features distinctive Ottoman-influenced architecture.",
+      "fr": "Nommée d'après le saint patron de Tunis, cette mosquée présente une architecture distincte influencée par l'Ottoman.",
+      "ar": "سمي على اسم القديس الراعي لتونس، يتميز هذا الجامع بالعمارة العثمانية المميزة"
+    }
+  },
+  {
+    "id": "mosque_kairouan_003",
+    "name": "Grande Mosquée de Kairouan",
+    "name_ar": "الجامع الكبير بالقيروان",
+    "region": "kairouan",
+    "location": {
+      "lat": 35.6781,
+      "lng": 10.1042,
+      "address": "Avenue Ibn al Jazzar, Kairouan"
+    },
+    "established_year": 670,
+    "architectural_style": "early_islamic",
+    "capacity": 8000,
+    "features": ["unesco_heritage", "historic", "pilgrimage_site"],
+    "adhan_style": "classical_maghrebi",
+    "visiting_info": {
+      "dress_code": "strict_modest",
+      "photography": "courtyard_only",
+      "women_section": "designated_area",
+      "accessibility": "partial_wheelchair",
+      "donation_suggested_tnd": "10",
+      "guided_tours": true
+    },
+    "prayer_times": {
+      "fajr": "05:25",
+      "dhuhr": "12:40",
+      "asr": "15:25",
+      "maghrib": "17:55",
+      "isha": "19:25"
+    },
+    "description": {
+      "en": "The Great Mosque of Kairouan, founded in 670 CE, is one of the oldest and most important mosques in North Africa.",
+      "fr": "La Grande Mosquée de Kairouan, fondée en 670 après J.-C., est l'une des mosquées les plus anciennes et les plus importantes d'Afrique du Nord.",
+      "ar": "جامع القيروان الكبير، تأسس عام 670 ميلادي، من أقدم وأهم المساجد في شمال أفريقيا"
+    }
+  }
+]
