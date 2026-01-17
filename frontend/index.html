@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nidaa Heritage - Carthage</title>
+    <link rel="stylesheet" href="css/style.css?v=2">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&family=Aref+Ruqaa:wght@400;700&display=swap"
+        rel="stylesheet">
+    <!-- Leaflet CSS loaded dynamically in app.js -->
+</head>
+
+<body>
+    <div class="app-container">
+        <div class="hero">
+            <div class="overlay"></div>
+            <div class="hero-content">
+                <h1>NIDAA HERITAGE</h1>
+                <h1 class="arabic-title">نداء</h1>
+                <p>Preserving the Sacred Sounds & Architecture of Tunisia</p>
+            </div>
+        </div>
+
+        <nav>
+            <button class="nav-btn active" data-tab="mosques">Mosques</button>
+            <button class="nav-btn" data-tab="adhan">Adhan Archive</button>
+            <button class="nav-btn" data-tab="intangible">Heritage</button>
+            <button class="nav-btn" data-tab="tours">Tours</button>
+            <button class="nav-btn" data-tab="map">Soundscape Map</button>
+            <button class="nav-btn" data-tab="research" style="display: none;">Research</button>
+            <button class="nav-btn" data-tab="curator" style="display: none;">Curator</button>
+
+            <div class="nav-controls" style="margin-left: auto; display:flex; gap: 10px;">
+                <button id="rtlToggle" class="icon-btn" title="Switch Language/Direction">🌐 العربية</button>
+            </div>
+        </nav>
+
+        <div class="search-container">
+            <input type="text" id="searchInput" class="search-input" placeholder="Search heritage...">
+            <select id="filterSelect" class="filter-select">
+                <option value="all">All Status</option>
+                <option value="safe">Safe</option>
+                <option value="vulnerable">Vulnerable</option>
+                <option value="endangered">Endangered</option>
+            </select>
+        </div>
+
+        <main id="content-area">
+            <!-- Content loads here -->
+            <div class="loading">Loading heritage data...</div>
+        </main>
+
+        <footer>
+            <p>&copy; 2025 Nidaa Project. Preserving history through sound and time.</p>
+            <p style="font-size: 0.8rem; opacity: 0.7; margin-top: 5px;">Academic project - Tunis Business School</p>
+        </footer>
+    </div>
+
+    <div id="modalOverlay" class="modal-overlay">
+        <div class="modal-content">
+            <button class="close-modal">&times;</button>
+            <div id="modalBody"></div>
+        </div>
+    </div>
+
+    <!-- Leaflet JS -->
+    <!-- Leaflet JS loaded dynamically in app.js -->
+    <script src="js/app.js?v=4" defer></script>
+</body>
+
+</html>

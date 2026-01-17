@@ -1,0 +1,18 @@
+[
+  {
+    "id": "contrib_1",
+    "submitter_id": "anonymous_tourist",
+    "resource_type": "adhan",
+    "payload": {
+      "resource_type": "mosque",
+      "data": {
+        "name": "Test Mosque",
+        "region": "Tunis"
+      },
+      "contributor_id": "curator_sarah"
+    },
+    "status": "submitted",
+    "reviewer_notes": null,
+    "submitted_at": "2026-01-04T12:22:36.708845"
+  }
+]

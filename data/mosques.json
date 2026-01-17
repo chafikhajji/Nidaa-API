@@ -12,7 +12,11 @@
     "established_year": 732,
     "architectural_style": "maghrebi",
     "capacity": 5000,
-    "features": ["historic", "educational", "tourist_accessible"],
+    "features": [
+      "historic",
+      "educational",
+      "tourist_accessible"
+    ],
     "adhan_style": "maliki_traditional",
     "visiting_info": {
       "dress_code": "modest_required",
@@ -48,7 +52,10 @@
     "established_year": 1692,
     "architectural_style": "ottoman_maghrebi",
     "capacity": 2000,
-    "features": ["historic", "community"],
+    "features": [
+      "historic",
+      "community"
+    ],
     "adhan_style": "ottoman_influenced",
     "visiting_info": {
       "dress_code": "modest_required",
@@ -84,7 +91,11 @@
     "established_year": 670,
     "architectural_style": "early_islamic",
     "capacity": 8000,
-    "features": ["unesco_heritage", "historic", "pilgrimage_site"],
+    "features": [
+      "unesco_heritage",
+      "historic",
+      "pilgrimage_site"
+    ],
     "adhan_style": "classical_maghrebi",
     "visiting_info": {
       "dress_code": "strict_modest",
@@ -105,6 +116,126 @@
       "en": "The Great Mosque of Kairouan, founded in 670 CE, is one of the oldest and most important mosques in North Africa.",
       "fr": "La Grande Mosquée de Kairouan, fondée en 670 après J.-C., est l'une des mosquées les plus anciennes et les plus importantes d'Afrique du Nord.",
       "ar": "جامع القيروان الكبير، تأسس عام 670 ميلادي، من أقدم وأهم المساجد في شمال أفريقيا"
+    }
+  },
+  {
+    "id": "mosque_sousse_004",
+    "name": "Grande Mosquée de Sousse",
+    "name_ar": "الجامع الكبير بسوسة",
+    "region": "sousse",
+    "location": {
+      "lat": 35.8275,
+      "lng": 10.6386,
+      "address": "Rue de la Grande Mosquée, Sousse Medina"
+    },
+    "established_year": 851,
+    "architectural_style": "aghlabid",
+    "capacity": 3000,
+    "features": [
+      "unesco_heritage",
+      "historic",
+      "fortified"
+    ],
+    "adhan_style": "coastal_maghrebi",
+    "visiting_info": {
+      "dress_code": "modest_required",
+      "photography": "allowed",
+      "women_section": "designated_area",
+      "accessibility": "partial",
+      "donation_suggested_tnd": "5",
+      "guided_tours": true
+    },
+    "prayer_times": {
+      "fajr": "05:35",
+      "dhuhr": "12:50",
+      "asr": "15:35",
+      "maghrib": "18:05",
+      "isha": "19:35"
+    },
+    "description": {
+      "en": "Built in 851 CE, this mosque is a masterpiece of Aghlabid architecture, known for its fortified appearance.",
+      "fr": "Construite en 851 après J.-C., cette mosquée est un chef-d'œuvre de l'architecture aghlabide, connue pour son aspect fortifié.",
+      "ar": "بني في عام 851 م، يعتبر هذا الجامع تحفة من العمارة الأغلبية، ويشتهر بمظهره المحصن"
+    }
+  },
+  {
+    "id": "mosque_monastir_005",
+    "name": "Grande Mosquée de Monastir",
+    "name_ar": "الجامع الكبير بالمنستير",
+    "region": "monastir",
+    "location": {
+      "lat": 35.7761,
+      "lng": 10.8322,
+      "address": "Route de la Falaise, Monastir"
+    },
+    "established_year": 1100,
+    "architectural_style": "zirid_almohad",
+    "capacity": 1500,
+    "features": [
+      "coastal",
+      "historic",
+      "community"
+    ],
+    "adhan_style": "traditional_tunisian",
+    "visiting_info": {
+      "dress_code": "modest_required",
+      "photography": "limited",
+      "women_section": "separate_entrance",
+      "accessibility": "stairs_only",
+      "donation_suggested_tnd": "3",
+      "guided_tours": false
+    },
+    "prayer_times": {
+      "fajr": "05:32",
+      "dhuhr": "12:47",
+      "asr": "15:32",
+      "maghrib": "18:02",
+      "isha": "19:32"
+    },
+    "description": {
+      "en": "A beautiful coastal mosque in Monastir, showcasing evolution through various dynasties including Zirids and Almohads.",
+      "fr": "Une belle mosquée côtière à Monastir, illustrant l'évolution à travers diverses dynasties, notamment les Zirides et les Almohades.",
+      "ar": "مسجد ساحلي جميل في المنستير ، يعرض التطور من خلال سلالات مختلفة بما في ذلك الزيريين والموحدين"
+    }
+  },
+  {
+    "id": "mosque_djerba_006",
+    "name": "Mosquée Fadhloun",
+    "name_ar": "جامع فضلون",
+    "region": "djerba",
+    "location": {
+      "lat": 33.8247,
+      "lng": 10.9575,
+      "address": "Midoun, Djerba"
+    },
+    "established_year": 1400,
+    "architectural_style": "ibadi_djerbian",
+    "capacity": 500,
+    "features": [
+      "cultural_heritage",
+      "rural",
+      "unique_architecture"
+    ],
+    "adhan_style": "djerbian_ibadi",
+    "visiting_info": {
+      "dress_code": "modest_required",
+      "photography": "full_access",
+      "women_section": "separate_building",
+      "accessibility": "ground_floor",
+      "donation_suggested_tnd": "5",
+      "guided_tours": true
+    },
+    "prayer_times": {
+      "fajr": "05:40",
+      "dhuhr": "12:55",
+      "asr": "15:40",
+      "maghrib": "18:10",
+      "isha": "19:40"
+    },
+    "description": {
+      "en": "Fadhloun Mosque is a unique example of Djerbian rural architecture, part of the island's UNESCO world heritage nomination.",
+      "fr": "La mosquée Fadhloun est un exemple unique d'architecture rurale djerbienne, faisant partie de la proposition de l'île au patrimoine mondial de l'UNESCO.",
+      "ar": "جامع فضلون هو مثال فريد للهندسة المعمارية الريفية في جربة، وهو جزء من ترشيح الجزيرة للتراث العالمي لليونسكو"
     }
   }
 ]

@@ -1,0 +1,45 @@
+[
+    {
+        "id": "tour_spiritual_sounds",
+        "title": "The Spiritual Sounds of Tunis",
+        "description": "A journey through the diverse Adhan styles of the Medina, from the Maliki tradition of Zitouna to the Hanafi interactions.",
+        "duration_minutes": 90,
+        "difficulty": "easy",
+        "stops": [
+            {
+                "mosque_id": "mosque_zitouna_001",
+                "order": 1,
+                "highlight": "Listen to the collective prayer recitation"
+            },
+            {
+                "mosque_id": "mosque_hamouda_002",
+                "order": 2,
+                "highlight": "Observe the distinctive octagonal minaret"
+            }
+        ],
+        "tags": [
+            "audio",
+            "walking",
+            "history"
+        ]
+    },
+    {
+        "id": "tour_hidden_courtyards",
+        "title": "Hidden Courtyards & Calligraphy",
+        "description": "Discover the architectural serenity of lesser-known mosques and their stunning tile work.",
+        "duration_minutes": 120,
+        "difficulty": "moderate",
+        "stops": [
+            {
+                "mosque_id": "mosque_koubba_003",
+                "order": 1,
+                "highlight": "Photography permitted in the courtyard"
+            }
+        ],
+        "tags": [
+            "photography",
+            "architecture",
+            "quiet"
+        ]
+    }
+]

@@ -1,0 +1,20 @@
+[
+  {
+    "username": "tourist_tom",
+    "password_hash": "$5$rounds=535000$.4UwAwR2NZcn.3Ot$qcGA4Qv9zB60A5n5Z6ohwD1CGx9ftoQAyGgu/5re9.4",
+    "role": "tourist",
+    "full_name": "Tom Tourist"
+  },
+  {
+    "username": "researcher_jane",
+    "password_hash": "$5$rounds=535000$.4UwAwR2NZcn.3Ot$qcGA4Qv9zB60A5n5Z6ohwD1CGx9ftoQAyGgu/5re9.4",
+    "role": "researcher",
+    "full_name": "Dr. Jane Scholar"
+  },
+  {
+    "username": "curator_sarah",
+    "password_hash": "$5$rounds=535000$.4UwAwR2NZcn.3Ot$qcGA4Qv9zB60A5n5Z6ohwD1CGx9ftoQAyGgu/5re9.4",
+    "role": "curator",
+    "full_name": "Sarah Curator"
+  }
+]
